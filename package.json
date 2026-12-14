@@ -1,6 +1,6 @@
 {
 	"name": "isvalid",
-	"version": "5.0.34",
+	"version": "5.0.35",
 	"description": "Async JSON validation library for node.js.",
 	"main": "./index.js",
 	"type": "module",
